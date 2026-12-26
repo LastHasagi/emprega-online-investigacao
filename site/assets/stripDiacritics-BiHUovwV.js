@@ -1,0 +1,1 @@
+function c(i){let e=String(i||"");try{typeof e.normalize=="function"&&(e=e.normalize("NFD"))}catch(r){}return e.replace(/[\u0300-\u036f]/g,"").replace(/á|à|ã|â|ä/gi,"a").replace(/é|è|ê|ë/gi,"e").replace(/í|ì|î|ï/gi,"i").replace(/ó|ò|õ|ô|ö/gi,"o").replace(/ú|ù|û|ü/gi,"u").replace(/ç/gi,"c").replace(/ñ/gi,"n")}export{c as s};

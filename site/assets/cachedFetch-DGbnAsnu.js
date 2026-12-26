@@ -1,0 +1,1 @@
+async function f(a,{ttlMs:c=18e4,storageKey:n}={}){const e=n||"fetch_cache_".concat(a);try{const t=sessionStorage.getItem(e);if(t){const{at:o,data:r}=JSON.parse(t);if(Date.now()-o<c)return r}}catch(t){}const s=await(await fetch(a)).json();try{sessionStorage.setItem(e,JSON.stringify({at:Date.now(),data:s}))}catch(t){}return s}export{f};

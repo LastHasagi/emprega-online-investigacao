@@ -1,0 +1,175 @@
+Voltar
+Política de Privacidade — Emprega Online
+
+Última atualização: 27/06/2026
+
+1. Introdução
+
+O Emprega Online, disponível em empregaonline.com, respeita a privacidade dos usuários e se compromete a tratar os dados pessoais de forma responsável, transparente e segura.
+
+Esta Política de Privacidade explica quais dados podem ser coletados, como são utilizados, por quanto tempo podem ser armazenados, com quem podem ser compartilhados e quais são os direitos dos usuários.
+
+Ao utilizar este site, o usuário declara estar ciente das condições descritas nesta Política.
+
+2. Sobre o site
+
+O Emprega Online é um portal digital voltado à divulgação de conteúdos informativos sobre carreira, mercado profissional, áreas de atuação, currículo, desenvolvimento profissional e informações relacionadas ao ambiente de trabalho.
+
+O site pode disponibilizar conteúdos, ferramentas, páginas informativas, recursos digitais e formulários relacionados à organização profissional do usuário.
+
+3. A quem esta Política se aplica
+
+Esta Política se aplica a todos os usuários que acessam ou utilizam o Emprega Online, incluindo visitantes, usuários cadastrados, pessoas que enviam informações por formulários e usuários que utilizam recursos digitais disponibilizados no site.
+
+4. Dados pessoais que podem ser coletados
+
+O Emprega Online poderá coletar os seguintes dados pessoais, quando fornecidos diretamente pelo usuário:
+
+nome;
+endereço de e-mail;
+currículo enviado ou preenchido pelo usuário;
+informações profissionais inseridas no currículo, como experiências, formação, habilidades, cursos e demais dados incluídos voluntariamente pelo próprio usuário.
+
+Além disso, o site poderá coletar dados técnicos de navegação, como:
+
+endereço IP;
+tipo de dispositivo;
+navegador utilizado;
+páginas acessadas;
+data e horário de acesso;
+cookies e tecnologias semelhantes;
+informações de interação com o site.
+
+O Emprega Online não solicita CPF, RG, dados bancários, senhas pessoais de terceiros ou documentos oficiais como requisito padrão para acesso aos conteúdos informativos, salvo se alguma funcionalidade específica for disponibilizada futuramente com aviso adequado ao usuário.
+
+Quando o usuário realiza uma compra, solicitamos o nome completo (ou razão social) e o CPF ou CNPJ exclusivamente para a emissão da nota fiscal e o cumprimento de obrigações legais e fiscais (LGPD, art. 7º, II). Esses dados não são exibidos publicamente nem utilizados para outras finalidades.
+
+Caso o usuário inclua espontaneamente informações adicionais dentro do próprio currículo, tais dados serão tratados apenas conforme as finalidades descritas nesta Política.
+
+5. Finalidades do tratamento dos dados
+
+Os dados pessoais poderão ser utilizados para:
+
+permitir o funcionamento adequado do site;
+identificar o usuário quando necessário;
+enviar comunicações relacionadas aos recursos utilizados;
+permitir o uso de ferramentas digitais, como criação, envio ou organização de currículo;
+responder solicitações feitas pelo usuário;
+melhorar a experiência de navegação;
+analisar o desempenho do site;
+prevenir fraudes, abusos e acessos indevidos;
+cumprir obrigações legais ou regulatórias;
+proteger direitos do site, dos usuários e de terceiros;
+melhorar conteúdos, páginas, funcionalidades e serviços oferecidos.
+6. Currículos e informações profissionais
+
+Quando o usuário envia, preenche ou gera um currículo por meio do site, as informações fornecidas poderão ser utilizadas para viabilizar a funcionalidade solicitada, organizar dados profissionais e disponibilizar ao próprio usuário o recurso contratado ou acessado.
+
+O usuário é responsável pela veracidade, atualização e conteúdo das informações inseridas em seu currículo.
+
+Recomenda-se que o usuário não inclua no currículo informações excessivas, sensíveis ou desnecessárias, como documentos pessoais, dados bancários, senhas, informações íntimas ou qualquer dado que não seja relevante para sua apresentação profissional.
+
+7. Bases legais
+
+O tratamento de dados pessoais poderá ocorrer com fundamento nas bases legais previstas na Lei Geral de Proteção de Dados Pessoais, incluindo, conforme o caso:
+
+execução de contrato ou de procedimentos preliminares relacionados ao serviço solicitado pelo usuário;
+consentimento do usuário;
+legítimo candidatura;
+cumprimento de obrigação legal ou regulatória;
+exercício regular de direitos.
+8. Compartilhamento de dados
+
+O Emprega Online poderá compartilhar dados pessoais somente quando necessário para o funcionamento do site, prestação dos serviços ou cumprimento de obrigações legais.
+
+O compartilhamento poderá ocorrer com:
+
+provedores de hospedagem;
+serviços de armazenamento;
+ferramentas de análise e estatísticas;
+serviços de e-mail;
+plataformas de pagamento, quando houver contratação de recurso pago;
+fornecedores técnicos necessários para funcionamento da plataforma;
+autoridades públicas, quando houver obrigação legal ou ordem válida.
+
+O Emprega Online não vende dados pessoais dos usuários.
+
+9. Pagamentos
+
+Quando houver contratação de serviços, planos, recursos digitais ou funcionalidades pagas, o pagamento poderá ser processado por plataformas terceirizadas.
+
+Nesses casos, dados necessários à transação poderão ser tratados diretamente pelo gateway de pagamento responsável, conforme suas próprias políticas de privacidade e segurança.
+
+O Emprega Online não armazena dados completos de cartão de crédito ou credenciais bancárias do usuário.
+
+10. Cookies e tecnologias semelhantes
+
+O site poderá utilizar cookies e tecnologias semelhantes para:
+
+garantir o funcionamento correto das páginas;
+lembrar preferências do usuário;
+melhorar a navegação;
+medir desempenho;
+analisar acessos e interações;
+reforçar a segurança do site.
+
+O usuário pode gerenciar ou bloquear cookies diretamente nas configurações do navegador. No entanto, a desativação de determinados cookies poderá afetar algumas funcionalidades do site.
+
+11. Links externos
+
+O Emprega Online poderá conter links para sites, páginas, plataformas, empresas, conteúdos ou serviços de terceiros.
+
+Ao acessar links externos, o usuário estará sujeito às políticas, termos e práticas de privacidade desses terceiros.
+
+O Emprega Online não se responsabiliza pelas práticas de privacidade, conteúdo, funcionamento ou tratamento de dados realizados por sites de terceiros.
+
+12. Segurança dos dados
+
+O Emprega Online adota medidas técnicas e administrativas razoáveis para proteger os dados pessoais contra acessos não autorizados, perda, uso indevido, alteração, divulgação ou destruição.
+
+Apesar dos esforços de segurança, nenhum sistema digital é totalmente livre de riscos. Por isso, o usuário também deve adotar cuidados ao navegar, enviar informações e utilizar recursos online.
+
+13. Retenção dos dados
+
+Os dados pessoais poderão ser armazenados pelo tempo necessário para cumprir as finalidades descritas nesta Política, atender solicitações do usuário, cumprir obrigações legais, prevenir fraudes ou exercer direitos.
+
+Quando os dados não forem mais necessários, poderão ser excluídos, anonimizados ou mantidos apenas quando houver fundamento legal aplicável.
+
+14. Direitos dos usuários
+
+Nos termos da Lei Geral de Proteção de Dados Pessoais, o usuário poderá solicitar:
+
+confirmação da existência de tratamento de dados;
+acesso aos dados pessoais;
+correção de dados incompletos, inexatos ou desatualizados;
+anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;
+portabilidade dos dados, quando aplicável;
+informações sobre compartilhamento de dados;
+revogação do consentimento, quando o tratamento depender de consentimento;
+eliminação de dados tratados com base no consentimento, observadas as hipóteses legais.
+
+As solicitações poderão ser feitas pelo canal de contato informado nesta Política.
+
+15. Canal de contato sobre privacidade
+
+Para dúvidas, solicitações ou exercício de direitos relacionados a dados pessoais, o usuário poderá entrar em contato pelo e-mail:
+
+contato@empregaonline.com
+
+Controladora responsável:
+
+Emprega Online
+
+Caso ainda não exista uma empresa formalmente constituída, este campo poderá ser preenchido com a identificação do responsável legal pelo site.
+
+16. Alterações desta Política
+
+Esta Política de Privacidade poderá ser atualizada a qualquer momento para refletir mudanças no site, nos serviços, nas funcionalidades, na legislação ou nas práticas de tratamento de dados.
+
+A versão mais recente estará sempre disponível em empregaonline.com.
+
+17. Legislação aplicável
+
+Esta Política será regida pelas leis da República Federativa do Brasil, especialmente pela Lei Geral de Proteção de Dados Pessoais — LGPD.
+
+© 2026 Emprega Online. Todos os direitos reservados.
